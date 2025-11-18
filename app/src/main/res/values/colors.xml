@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_primary">#7575F2</color>
+    <color name="maroon">#800020</color>
+    <color name="navy_blue">#292966</color>
+    <color name="light_pink">#FFB6C1</color>
+    <color name="neon_yellow">#F2FF00</color>
+    <color name="light_green">#BAFFBA</color>
+    <color name="lavender">#E3DAFD</color>
+    <color name="light_cyan">#DEFAFF</color>
+    <color name="beige">#E1DCC5</color>
+    <color name="pastel_purple">#CCCCFF</color>
+    <color name="google_green">#34A853</color>
+    <color name="peach">#E6BAA3</color>
+    <color name="gray">#808080</color>
+
+</resources>

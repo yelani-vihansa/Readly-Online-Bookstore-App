@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base dark theme -->
+    <style name="Base.Theme.Readly" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Dark mode primary colors -->
+        <item name="colorPrimary">@color/pastel_purple</item>
+        <item name="colorOnPrimary">@color/navy_blue</item>
+        <item name="colorPrimaryContainer">@color/navy_blue</item>
+        <item name="colorOnPrimaryContainer">@color/lavender</item>
+
+        <!-- Dark background colors -->
+        <item name="android:windowBackground">@color/navy_blue</item>
+        <item name="colorSurface">@color/navy_blue</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Status bar remains consistent -->
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- NoActionBar variants inherit from base -->
+    <style name="Theme.Readly.NoActionBar" parent="Theme.Readly" />
+
+    <!-- Launch screen stays purple even in dark mode -->
+    <style name="Theme.Readly.Launch" parent="Theme.Readly.NoActionBar">
+        <item name="android:windowBackground">@color/purple_primary</item>
+    </style>
+</resources>

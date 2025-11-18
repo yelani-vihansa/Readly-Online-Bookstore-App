@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Readly</string>
+    <string name="app_logo">App Logo</string>
+    <string name="back_button">Back</string>
+
+    <string name="back_button_desc">Back button</string>
+    <string name="card_number_desc">Card number input</string>
+    <string name="exp_month_desc">Expiration month</string>
+    <string name="exp_year_desc">Expiration year</string>
+    <string name="cvn_desc">Security code</string>
+    <string name="total_price">LKR %s</string>
+
+</resources>
